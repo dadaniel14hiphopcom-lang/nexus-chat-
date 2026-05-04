@@ -1,0 +1,8 @@
+{
+  "name": "Nexus Chat",
+  "description": "A feature-rich instant messaging app with profiles, stories, groups, channels, and media sharing.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
